@@ -1,0 +1,6 @@
+{
+  "name": "CareerIQ",
+  "description": "AI Student Skill & Career Intelligence — Discover Your Potential. Bridge Your Skill Gaps. Build Your Future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
